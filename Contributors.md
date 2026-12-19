@@ -10020,6 +10020,9 @@ Getting started to open source contributions
 - [Hardesh Agarwal](https://github.com/kinghardesh)
 - [Laxmipriya Mishra](https://github.com/Laxmipriya-coder)
 - [Eve Tomale]
+- [Pranav] (https://github.com/pranavvvvvvvvvvvv) i am nub
+
+add msg like, first contribution or i am gay or something
 - - [Jansi](https://github.com/jansiethirajan12) - Hey, cant wiat to do wonders. EXCITED!!!!
 - [Juan Camilo](https://github.com/camiloo2525) - Hello, my name is Juan Camilo; this is my first contribution to an open-source project.
 - [Tzisai] (https://github.com/tzisai) - My first contribution!
